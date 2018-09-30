@@ -36,4 +36,4 @@ git checkout [branch name]
 - git checkout -b [branch name] will automatically create the branch and checkout at the same time
 
 git push -u [origin] [branch]
-- Push the branch to GitHub to the origin branch, usually master
+- Push the branch to GitHub and create a relationship between the local branch and the remote branch in GitHub
