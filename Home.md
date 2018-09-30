@@ -27,3 +27,12 @@ ssh -T git@github.com
 
 ssh -Tv git@github.com (gets you more verbose information on authentication)
 
+# Commands for Branching
+git branch [branch name]
+- Create a local branch
+
+git checkout [branch name] 
+- Switch to a local branch to work with, files in working directory are replaced with that branch
+
+git push -u [origin] [branch]
+- Push the branch to GitHub to the origin branch, usually master
