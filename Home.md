@@ -1,0 +1,25 @@
+Welcome to the working-with-git wiki!
+
+# Create a New Repository in the Command Line
+
+echo "# working-with-git" >> README.md
+
+git init
+
+git add README.md
+
+git commit -m "first commit"
+
+git remote add origin https://github.com/ea991/working-with-git.git
+
+git push -u origin master
+
+# Push existing local repository from the command line
+
+git remote add origin https://github.com/ea991/working-with-git.git
+
+git push -u origin master
+
+# Generate SSH Key to connect to GitHub
+ssh-keygen -t rsa -b 4096 -C "ea991@yahoo.com"
+
