@@ -33,6 +33,7 @@ git branch [branch name]
 
 git checkout [branch name] 
 - Switch to a local branch to work with, files in working directory are replaced with that branch
+- git checkout -b [branch name] will automatically create the branch and checkout at the same time
 
 git push -u [origin] [branch]
 - Push the branch to GitHub to the origin branch, usually master
