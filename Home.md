@@ -20,6 +20,8 @@ git remote add origin https://github.com/ea991/working-with-git.git
 
 git push -u origin master
 
+git push --tags (to push tags to GitHub)
+
 # Generate SSH Key to connect to GitHub and test SSH connection
 ssh-keygen -t rsa -b 4096 -C "ea991@yahoo.com"
 
