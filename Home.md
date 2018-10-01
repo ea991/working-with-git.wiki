@@ -37,3 +37,7 @@ git checkout [branch name]
 
 git push -u [origin] [branch]
 - Push the branch to GitHub and create a relationship between the local branch and the remote branch in GitHub
+
+# Git Log command to get information about history of commits
+
+git log --oneline --graph --decorate --all
