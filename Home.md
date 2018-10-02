@@ -22,6 +22,8 @@ git push -u origin master
 
 git push --tags (to push tags to GitHub)
 
+git remote -v (to see which repository you're working with)
+
 # Generate SSH Key to connect to GitHub and test SSH connection
 ssh-keygen -t rsa -b 4096 -C "ea991@yahoo.com"
 
